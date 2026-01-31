@@ -1,3 +1,3 @@
-duck
-mammoth
-cat
+DUCK
+MAMMOTH
+CAT
