@@ -1,0 +1,11 @@
+# Ignorera alla .jar-filer
+*.jar
+
+# Ignorera alla filer i out- och target-kataloger
+out/
+target/
+
+# Tillåt HTML-filer även om de finns i target
+!target/**/*.html
+
+.idea/
